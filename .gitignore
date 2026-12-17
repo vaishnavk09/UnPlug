@@ -1,0 +1,18 @@
+# Gradle and Kotlin build output
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Machine-specific SDK path
+local.properties
+
+# Built APKs (attach them to a release instead)
+*.apk
+*.aab
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+captures/

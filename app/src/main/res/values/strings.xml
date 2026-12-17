@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unplug</string>
+    <string name="accessibility_description">Unplug uses this to see which app has just opened, so it can block the apps you chose. If you turn on Shorts or Reels blocking, it also checks the screen layout inside YouTube and Instagram to spot their short-video players. It does not read your messages or anything you type, and nothing leaves your phone.</string>
+</resources>
